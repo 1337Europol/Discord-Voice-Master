@@ -163,3 +163,5 @@ Copyright © 2026 [httpmethod](https://github.com/1337Europol) · Discord ID `14
 Released under the license in the [LICENSE](LICENSE) file.
 
 The developer credits in `src/config/credits.ts` and the `/credits` command must stay intact in every copy, fork or redistribution of this project.
+
+Also Thanks Claude For The README ! ^^
