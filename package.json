@@ -1,0 +1,21 @@
+{
+    "name": "europol voicemaster",
+    "version": "1.0.0",
+    "description": "voicemaster for discord servers",
+    "type": "module",
+    "scripts": {
+        "start": "bun src/index.ts",
+        "dev": "bun --watch src/index.ts",
+        "typecheck": "tsc --noEmit"
+    },
+    "engines": {
+        "bun": ">=1.2.0"
+    },
+    "dependencies": {
+        "discord.js": "^14.22.1"
+    },
+    "devDependencies": {
+        "@types/bun": "^1.3.0",
+        "typescript": "^5.9.0"
+    }
+}
