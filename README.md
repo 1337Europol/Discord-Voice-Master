@@ -15,6 +15,20 @@ Built with TypeScript, [discord.js](https://discord.js.org) and [Bun](https://bu
 - Small local HTTP API for health and stats
 - Open source, see [License and credits](#license-and-credits)
 
+## Preview
+
+**Control panel**
+
+<p align="center">
+  <img src="assets/preview/panel.png" alt="Voice Interface control panel" width="560">
+</p>
+
+**Member context menu** (right click a member, then **Apps**)
+
+<p align="center">
+  <img src="assets/preview/context-menu.png" alt="Context menu with Blacklist, Disconnect and Unblacklist" width="560">
+</p>
+
 ## Commands
 
 | Command | Description |
